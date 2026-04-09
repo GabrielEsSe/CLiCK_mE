@@ -46,10 +46,10 @@ function uploadLevel() {
             };
         }
 
-        // BOTONES DE COLOR (ROSAS)
+        
         if (infoBoton.type === "colour") {
             btn.classList.add("boton");
-            btn.classList.add("boton" + ((i % 30) + 1)); // 🔥 usa los 30 estilos
+            btn.classList.add("boton" + ((i % 30) + 1));
 
             btn.onclick = () => {
                 if (infoBoton.isRight) {
