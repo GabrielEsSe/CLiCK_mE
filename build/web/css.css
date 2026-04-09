@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+    text-align: center;
+}
+/*
+MAY BE
+#game {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+*/
+.css-button-sliding-to-left--sky {
+    min-width: 130px;
+    height: 40px;
+    color: #4433ff;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #fff;
+    overflow: hidden;
+    border: 2px solid #4433ff;
+    margin: 10px;
+}
+
+.css-button-sliding-to-left--sky:hover {
+    color: #fff;
+}
+
+.css-button-sliding-to-left--sky:hover:after {
+    width: 100%;
+}
+
+.css-button-sliding-to-left--sky:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #4433ff;
+}
+
+/* Botones */
+/* ESTILO BASE (efecto animado) */
+.boton {
+    min-width: 130px;
+    height: 40px;
+    color: #FFFFFF;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #FFFFFF;
+    overflow: hidden;
+    border: 2px solid #FFFFFF;
+    margin: 10px;
+}
+
+.boton:hover:after {
+    width: 100%;
+}
+
+.boton:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.3s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+}
+
+/* 1–10 (claros) */
+.boton1  { color:#FFF0F5; } .boton1:after  { background:#FFD1DC; }
+.boton2  { color:#FFE4E1; } .boton2:after  { background:#FFC0CB; }
+.boton3  { color:#FFDDE1; } .boton3:after  { background:#FFB6C1; }
+.boton4  { background:#FFD1DC; border:2px solid #FFD1DC; } .boton4:after  { background:#FF99CC; }
+.boton5  { background:#FFC0CB; border:2px solid #FFC0CB; } .boton5:after  { background:#FF85A2; }
+.boton6  { background:#FFB6C1; border:2px solid #FFB6C1; } .boton6:after  { background:#FF7FAF; }
+.boton7  { background:#FFA6C9; border:2px solid #FFA6C9; } .boton7:after  { background:#FF69B4; }
+.boton8  { background:#FF99CC; border:2px solid #FF99CC; } .boton8:after  { background:#FF5CA8; }
+.boton9  { background:#FF85A2; border:2px solid #FF85A2; } .boton9:after  { background:#FF4DA6; }
+.boton10 { background:#FF7FAF; border:2px solid #FF7FAF; } .boton10:after { background:#FF3E96; }
+
+/* 11–20 (medios) */
+.boton11 { background:#FF6EB4; border:2px solid #FF6EB4; } .boton11:after { background:#FF2F92; }
+.boton12 { background:#FF69B4; border:2px solid #FF69B4; } .boton12:after { background:#FF1493; }
+.boton13 { background:#FF5CA8; border:2px solid #FF5CA8; } .boton13:after { background:#F70D8C; }
+.boton14 { background:#FF4DA6; border:2px solid #FF4DA6; } .boton14:after { background:#EC008C; }
+.boton15 { background:#FF3E96; border:2px solid #FF3E96; } .boton15:after { background:#E75480; }
+.boton16 { background:#FF2F92; border:2px solid #FF2F92; } .boton16:after { background:#E0218A; }
+.boton17 { background:#FF1493; border:2px solid #FF1493; } .boton17:after { background:#D63384; }
+.boton18 { background:#F70D8C; border:2px solid #F70D8C; } .boton18:after { background:#C71585; }
+.boton19 { background:#EC008C; border:2px solid #EC008C; } .boton19:after { background:#C2185B; }
+.boton20 { background:#E75480; border:2px solid #E75480; } .boton20:after { background:#AD1457; }
+
+/* 21–30 (oscuros) */
+.boton21 { background:#E0218A; border:2px solid #E0218A; } .boton21:after { background:#9C1B5A; }
+.boton22 { background:#D63384; border:2px solid #D63384; } .boton22:after { background:#880E4F; }
+.boton23 { background:#C71585; border:2px solid #C71585; } .boton23:after { background:#800040; }
+.boton24 { background:#C2185B; border:2px solid #C2185B; } .boton24:after { background:#660033; }
+.boton25 { background:#AD1457; border:2px solid #AD1457; } .boton25:after { background:#4A001F; }
+.boton26 { background:#9C1B5A; border:2px solid #9C1B5A; } .boton26:after { background:#3A0018; }
+.boton27 { background:#880E4F; border:2px solid #880E4F; } .boton27:after { background:#2A0012; }
+.boton28 { background:#800040; border:2px solid #800040; } .boton28:after { background:#1F000D; }
+.boton29 { background:#660033; border:2px solid #660033; } .boton29:after { background:#140008; }
+.boton30 { background:#4A001F; border:2px solid #4A001F; } .boton30:after { background:#000000; }
