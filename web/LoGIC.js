@@ -78,11 +78,11 @@ function uploadLevel() {
                 }
             };
         }
-
         // BOToNES dE COLOr
         if (infoBoton.type === "colour") {
             btn.classList.add("boton");
             btn.classList.add("boton" + (i + 1));
+
 
             btn.onclick = () => {
                 if (infoBoton.isRight) {
