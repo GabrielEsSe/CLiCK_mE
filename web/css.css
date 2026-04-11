@@ -5,18 +5,18 @@ body {
     align-items: center;
     height: 100vh;
     margin: 0;
-    background-color: #f0f2f5;
+    background-color: #ffffff;
     text-align: center;
 }
-/*
-MAY BE
 #game {
-    background: white;
-    padding: 2rem;
-    border-radius: 15px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column; 
+    height: 100vh;          
+    width: 100%;
+    margin: 0;
+    overflow: hidden;      
 }
-*/
+
 .css-button-sliding-to-left--sky {
     min-width: 130px;
     height: 40px;
@@ -57,7 +57,7 @@ MAY BE
 }
 
 /* Botones */
-/* ESTILO BASE (efecto animado) */
+/* ESTILO BASE */
 .boton {
     min-width: 130px;
     height: 40px;
@@ -92,34 +92,28 @@ MAY BE
     height: 100%;
 }
 
-/* 1–10 (claros) */
-.boton1  { color:#FFF0F5; } .boton1:after  { background:#FFD1DC; }
-.boton2  { color:#FFE4E1; } .boton2:after  { background:#FFC0CB; }
-.boton3  { color:#FFDDE1; } .boton3:after  { background:#FFB6C1; }
-.boton4  { background:#FFD1DC; border:2px solid #FFD1DC; } .boton4:after  { background:#FF99CC; }
-.boton5  { background:#FFC0CB; border:2px solid #FFC0CB; } .boton5:after  { background:#FF85A2; }
-.boton6  { background:#FFB6C1; border:2px solid #FFB6C1; } .boton6:after  { background:#FF7FAF; }
-.boton7  { background:#FFA6C9; border:2px solid #FFA6C9; } .boton7:after  { background:#FF69B4; }
-.boton8  { background:#FF99CC; border:2px solid #FF99CC; } .boton8:after  { background:#FF5CA8; }
-.boton9  { background:#FF85A2; border:2px solid #FF85A2; } .boton9:after  { background:#FF4DA6; }
-.boton10 { background:#FF7FAF; border:2px solid #FF7FAF; } .boton10:after { background:#FF3E96; }
+.boton1  { background:#FFD1DC; border:2px solid #FFD1DC; } .boton1:after  { background:#FF99CC; }
+.boton2  { background:#FFC0CB; border:2px solid #FFC0CB; } .boton2:after  { background:#FF85A2; }
+.boton3  { background:#FFB6C1; border:2px solid #FFB6C1; } .boton3:after  { background:#FF7FAF; }
+.boton4  { background:#FFA6C9; border:2px solid #FFA6C9; } .boton4:after  { background:#FF69B4; }
+.boton5  { background:#FF99CC; border:2px solid #FF99CC; } .boton5:after  { background:#FF5CA8; }
+.boton6  { background:#FF85A2; border:2px solid #FF85A2; } .boton6:after  { background:#FF4DA6; }
+.boton7 { background:#FF7FAF; border:2px solid #FF7FAF; } .boton7:after { background:#FF3E96; }
 
-/* 11–20 (medios) */
-.boton11 { background:#FF6EB4; border:2px solid #FF6EB4; } .boton11:after { background:#FF2F92; }
-.boton12 { background:#FF69B4; border:2px solid #FF69B4; } .boton12:after { background:#FF1493; }
-.boton13 { background:#FF5CA8; border:2px solid #FF5CA8; } .boton13:after { background:#F70D8C; }
-.boton14 { background:#FF4DA6; border:2px solid #FF4DA6; } .boton14:after { background:#EC008C; }
-.boton15 { background:#FF3E96; border:2px solid #FF3E96; } .boton15:after { background:#E75480; }
-.boton16 { background:#FF2F92; border:2px solid #FF2F92; } .boton16:after { background:#E0218A; }
-.boton17 { background:#FF1493; border:2px solid #FF1493; } .boton17:after { background:#D63384; }
-.boton18 { background:#F70D8C; border:2px solid #F70D8C; } .boton18:after { background:#C71585; }
-.boton19 { background:#EC008C; border:2px solid #EC008C; } .boton19:after { background:#C2185B; }
-.boton20 { background:#E75480; border:2px solid #E75480; } .boton20:after { background:#AD1457; }
+.boton8 { background:#FF6EB4; border:2px solid #FF6EB4; } .boton8:after { background:#FF2F92; }
+.boton9 { background:#FF69B4; border:2px solid #FF69B4; } .boton9:after { background:#FF1493; }
+.boton10 { background:#FF5CA8; border:2px solid #FF5CA8; } .boton10:after { background:#F70D8C; }
+.boton11 { background:#FF4DA6; border:2px solid #FF4DA6; } .boton11:after { background:#EC008C; }
+.boton12 { background:#FF3E96; border:2px solid #FF3E96; } .boton12:after { background:#E75480; }
+.boton13 { background:#FF2F92; border:2px solid #FF2F92; } .boton13:after { background:#E0218A; }
+.boton14 { background:#FF1493; border:2px solid #FF1493; } .boton14:after { background:#D63384; }
+.boton15 { background:#F70D8C; border:2px solid #F70D8C; } .boton15:after { background:#C71585; }
+.boton16 { background:#EC008C; border:2px solid #EC008C; } .boton16:after { background:#C2185B; }
+.boton17 { background:#E75480; border:2px solid #E75480; } .boton17:after { background:#AD1457; }
 
-/* 21–30 (oscuros) */
-.boton21 { background:#E0218A; border:2px solid #E0218A; } .boton21:after { background:#9C1B5A; }
-.boton22 { background:#D63384; border:2px solid #D63384; } .boton22:after { background:#880E4F; }
-.boton23 { background:#C71585; border:2px solid #C71585; } .boton23:after { background:#800040; }
+.boton18 { background:#E0218A; border:2px solid #E0218A; } .boton18:after { background:#9C1B5A; }
+.boton19 { background:#D63384; border:2px solid #D63384; } .boton19:after { background:#880E4F; }
+.boton20 { background:#C71585; border:2px solid #C71585; } .boton20:after { background:#800040; }
 .boton24 { background:#C2185B; border:2px solid #C2185B; } .boton24:after { background:#660033; }
 .boton25 { background:#AD1457; border:2px solid #AD1457; } .boton25:after { background:#4A001F; }
 .boton26 { background:#9C1B5A; border:2px solid #9C1B5A; } .boton26:after { background:#3A0018; }
@@ -127,3 +121,329 @@ MAY BE
 .boton28 { background:#800040; border:2px solid #800040; } .boton28:after { background:#1F000D; }
 .boton29 { background:#660033; border:2px solid #660033; } .boton29:after { background:#140008; }
 .boton30 { background:#4A001F; border:2px solid #4A001F; } .boton30:after { background:#000000; }
+
+/* BoTONES De TAMAÑo*/
+header-juego {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+.bodyT {
+    font-family: Arial, sans-serif;
+    justify-content: left;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+.BaSE {
+    min-width: 130px;
+    height: 40px;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE:hover {
+    color: #000000;
+}
+
+.BaSE:hover:after {
+    width: 100%;
+}
+
+.BaSE:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}
+/*EsTILOS PaRA BoTONES "SiZES"*/
+.BaSE1 {
+    min-width: 130px;
+    height: 40px;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE1:hover {
+    color: #000000;
+}
+
+.BaSE1:hover:after {
+    width: 100%;
+}
+
+.BaSE1:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}
+.BaSE2 {
+    min-width: 200px;
+    height: 62px;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE2:hover {
+    color: #000000;
+}
+
+.BaSE2:hover:after {
+    width: 100%;
+}
+
+.BaSE2:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}
+.BaSE3 {
+    min-width: 547px;
+    height: 168px;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE3:hover {
+    color: #000000;
+}
+
+.BaSE3:hover:after {
+    width: 100%;
+}
+
+.BaSE3:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}
+.BaSE4 {
+    min-width: 378px;
+    height: 116px;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE4:hover {
+    color: #000000;
+}
+
+.BaSE4:hover:after {
+    width: 100%;
+}
+
+.BaSE4:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}
+.BaSE5 {
+    min-width: 276px;
+    height: 85px;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE5:hover {
+    color: #000000;
+}
+
+.BaSE5:hover:after {
+    width: 100%;
+}
+
+.BaSE5:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}
+.BaSE6 {
+    min-width: 10px;
+    height: 30px;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE6:hover {
+    color: #000000;
+}
+
+.BaSE6:hover:after {
+    width: 100%;
+}
+
+.BaSE6:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}
+.BaSE7 {
+    min-width: 5px;
+    height: 1.5px;
+    color: #000000;
+    padding: 5px 10px;
+    font-size: 8px;
+    line-height: 2.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    outline: none;
+    border-radius: 5px;
+    z-index: 0;
+    background: #ffffff;
+    overflow: hidden;
+    border: 2px solid #000000;
+    margin: 10px;
+}
+
+.BaSE7:hover {
+    color: #000000;
+}
+
+.BaSE7:hover:after {
+    width: 100%;
+}
+
+.BaSE7:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    transition: all 0.2s ease;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: #ffffff;
+}

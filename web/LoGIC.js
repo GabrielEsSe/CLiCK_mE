@@ -8,12 +8,41 @@ const niveles = [
     },
     {
         title: "Level 2",
-        goal: "Click the button color:",
+        goal: "Click the button color: #F70D8C",
         buttons: [
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
             { text: "Click me", type: "colour", isRight: true },
             { text: "Click me", type: "colour", isRight: false },
             { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
+            { text: "Click me", type: "colour", isRight: false },
             { text: "Click me", type: "colour", isRight: false }
+        ]
+    },
+    {
+        title: "Leve 3",
+        goal: "Click all the Buttons",
+        buttons: [
+            {text: "Click me", type: "sizes", isRight: true},
+            {text: "Click me", type: "sizes", isRight: true},
+            {text: "Click me", type: "sizes", isRight: true},
+            {text: "Click me", type: "sizes", isRight: true},
+            {text: "Click me", type: "sizes", isRight: true},
+            {text: "Click me", type: "sizes", isRight: true},
+            {text: "Click me", type: "sizes", isRight: true}
         ]
     }
 ];
@@ -26,14 +55,18 @@ function uploadLevel() {
     document.getElementById("title-level").innerText = nivelActual.title;
     document.getElementById("instructions").innerText = nivelActual.goal;
 
+    const centro = document.getElementById("header-juego");
     const buttonsArea = document.getElementById("action-area");
     buttonsArea.innerHTML = "";
+
+    
+    let counter = 0;
 
     nivelActual.buttons.forEach((infoBoton, i) => {
         const btn = document.createElement("button");
         btn.innerText = infoBoton.text;
 
-        // BOTÓN NORMAL
+        // BoTÓN NoRMAL 
         if (infoBoton.type === "normal") {
             btn.classList.add("css-button-sliding-to-left--sky");
 
@@ -46,20 +79,37 @@ function uploadLevel() {
             };
         }
 
-        // BOTONES DE COLOR (ROSAS)
+        // BOToNES dE COLOr
         if (infoBoton.type === "colour") {
             btn.classList.add("boton");
-            btn.classList.add("boton" + ((i % 30) + 1)); // 🔥 usa los 30 estilos
+            btn.classList.add("boton" + (i + 1));
 
             btn.onclick = () => {
                 if (infoBoton.isRight) {
                     nextLevel();
                 } else {
-                    alert("ñoño");
+                    alert("¿Seguro?");
                 }
             };
         }
-
+        // BoTONES DE TAMAñO
+        if(infoBoton.type === "sizes"){
+            centro.classList.add("header-juego")
+            buttonsArea.classList.add("bodyT");
+            btn.classList.add("BaSE" + (i + 1));
+            btn.onclick = () => {
+                if(infoBoton.isRight){
+                    infoBoton.isRight = false
+                    counter ++
+                    alert("BoTONES : " + counter + "/ 7")
+                    btn.remove()
+                    btn.innerHTML = ""
+                }
+                if(counter === 7){
+                    nextLevel();
+                }
+            };
+        }
         buttonsArea.appendChild(btn);
     });
 }
@@ -70,7 +120,8 @@ function nextLevel() {
     if (index < niveles.length) {
         uploadLevel();
     } else {
-        document.getElementById("game").innerHTML = "<h1>¡Ganaste!</h1>";
+        document.body.classList.remove("bodyT");
+        document.getElementById("game").innerHTML = "<h1>BiEN</h1>";
     }
 }
 
